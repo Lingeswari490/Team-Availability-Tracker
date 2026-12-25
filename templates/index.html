@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Availability Tracker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Team Availability Tracker</h1>
+        <p>Manage your team's availability</p>
+    </header>
+
+    <main class="container">
+        <div class="summary">
+            <h2>Available Members</h2>
+            <p><span id="available-count">0</span> Members Available</p>
+        </div>
+
+        <div id="member-list" class="member-grid"></div>
+
+        <p id="error-message" class="error"></p>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
